@@ -16,8 +16,12 @@ It extracts and cleans the text, splits it into overlapping chunks, converts the
 
 
 
-Short version for a resume
+Key features
 
-Built a RAG-based Q&A app using Python, Streamlit, OpenAI and FAISS that answers questions from documents and webpages with source citations.
+Multiple file uploads and webpage links
+Chat interface with follow-up questions
+Source names under answers, with page numbers for PDFs
+Cached embeddings, so unchanged content isn't processed again
+Loading indicators and clear error messages
 
-This describes the version I built. Add Gemini, BM25, reranking or Playwright only once they're actually working in your app.
+Tech stack: Python, Streamlit, OpenAI API, FAISS, pypdf, python-docx, BeautifulSoup
