@@ -25,3 +25,7 @@ Cached embeddings, so unchanged content isn't processed again
 Loading indicators and clear error messages
 
 Tech stack: Python, Streamlit, OpenAI API, FAISS, pypdf, python-docx, BeautifulSoup
+Cached embeddings, so unchanged content isn't processed again
+Loading indicators and clear error messages
+
+Tech stack: Python, Streamlit, OpenAI API, FAISS, pypdf, python-docx, BeautifulSoup
